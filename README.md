@@ -4,8 +4,6 @@ A small end-to-end analysis of order fulfilment: generate data, clean it, query 
 
 **The data is synthetic.** `generate_data.py` creates 5,000 random orders with a fixed seed. It is not data from any real company. The branch differences below were built into the generator, so the results show the method, not real business findings.
 
-**Built with AI assistance.** The code and documentation were written with an AI assistant.
-
 ## What it does
 1. `generate_data.py` creates `data/orders_synthetic.csv` (order, branch, category, SLA hours, status, resolution time, delay reason). It adds duplicates and inconsistent branch spelling on purpose.
 2. `analysis.py` cleans the data (removes duplicates, fixes branch names), then splits it:
